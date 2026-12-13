@@ -1,4 +1,4 @@
-public class Largestnumber {
+public class LargestNumber {
     public static void main(String[] args){
         int a=10,b=30,c=3;
         if(a>b && a>c){

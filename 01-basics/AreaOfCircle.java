@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class areaofcircle {
+public class AreaOfCircle {
 
     public static void main(String[]args){
         double r;
